@@ -1,0 +1,8 @@
+# Sharmila Makeup Artist
+# Replace YOURDOMAIN.com with the production domain before launch.
+
+User-agent: *
+Allow: /
+Disallow: /404.html
+
+Sitemap: https://YOURDOMAIN.com/sitemap.xml
